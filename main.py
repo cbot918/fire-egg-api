@@ -8,6 +8,7 @@ app = FastAPI()
 @app.get("/")
 def home():
     res = {"a":"b"}
+    print(res)
     return res
 
 
