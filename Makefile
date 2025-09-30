@@ -1,0 +1,3 @@
+run:
+	uv run uvicorn --reload main:app --port 8101
+
